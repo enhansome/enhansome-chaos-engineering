@@ -76,7 +76,7 @@
             "open_issues": 34,
             "owner": "Netflix",
             "repo": "chaosmonkey",
-            "stars": 17277,
+            "stars": 17275,
             "topics": []
           },
           "first_seen": "2026-08-28T17:43:21.442Z"
@@ -97,7 +97,7 @@
             "open_issues": 95,
             "owner": "Shopify",
             "repo": "toxiproxy",
-            "stars": 12552,
+            "stars": 12557,
             "topics": [
               "chaos",
               "down",
@@ -128,7 +128,7 @@
             "open_issues": 401,
             "owner": "chaos-mesh",
             "repo": "chaos-mesh",
-            "stars": 8000,
+            "stars": 8002,
             "topics": [
               "chaos",
               "chaos-engineering",
@@ -163,7 +163,7 @@
             "open_issues": 386,
             "owner": "chaosblade-io",
             "repo": "chaosblade",
-            "stars": 6482,
+            "stars": 6483,
             "topics": [
               "alibaba",
               "chaos-engineering",
@@ -193,7 +193,7 @@
             "open_issues": 419,
             "owner": "openark",
             "repo": "orchestrator",
-            "stars": 5765,
+            "stars": 5764,
             "topics": [
               "high-availability",
               "management-system",
@@ -319,7 +319,7 @@
             "open_issues": 3,
             "owner": "chaostoolkit",
             "repo": "chaostoolkit",
-            "stars": 2033,
+            "stars": 2034,
             "topics": [
               "automation",
               "chaos-engineering",
@@ -402,7 +402,7 @@
             "open_issues": 106,
             "owner": "lyft",
             "repo": "clutch",
-            "stars": 1767,
+            "stars": 1766,
             "topics": [
               "developer-portal",
               "infrastructure-management",
@@ -427,7 +427,7 @@
             "open_issues": 3,
             "owner": "lucky-sideburn",
             "repo": "kubeinvaders",
-            "stars": 1134,
+            "stars": 1133,
             "topics": [
               "aliens",
               "chaos",
@@ -461,7 +461,7 @@
             "open_issues": 8,
             "owner": "mefellows",
             "repo": "muxy",
-            "stars": 828,
+            "stars": 829,
             "topics": [
               "chaos",
               "chaos-engineering",
@@ -488,7 +488,7 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2026-11-19T21:55:33Z",
-            "open_issues": 18,
+            "open_issues": 22,
             "owner": "kube-burner",
             "repo": "kube-burner",
             "stars": 814,
@@ -624,7 +624,7 @@
             "open_issues": 15,
             "owner": "osrg",
             "repo": "namazu",
-            "stars": 495,
+            "stars": 496,
             "topics": [
               "flaky-tests",
               "testing-tools"
@@ -711,7 +711,7 @@
             "open_issues": 3,
             "owner": "mrwilson",
             "repo": "byte-monkey",
-            "stars": 229,
+            "stars": 228,
             "topics": [
               "chaos-engineering",
               "chaos-monkey",
@@ -1147,7 +1147,7 @@
                 "open_issues": 9,
                 "owner": "alexei-led",
                 "repo": "pumba",
-                "stars": 3187,
+                "stars": 3188,
                 "topics": [
                   "chaos",
                   "chaos-engineering",
@@ -1268,10 +1268,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2025-08-28T14:43:14Z",
-            "open_issues": 123,
+            "open_issues": 125,
             "owner": "dastergon",
             "repo": "awesome-sre",
-            "stars": 13803,
+            "stars": 13802,
             "topics": [
               "alerting",
               "availability",
@@ -1331,7 +1331,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:34:05.714Z",
+    "last_updated": "2026-11-29T14:35:11.080Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Chaos Engineering resources.",
