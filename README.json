@@ -76,7 +76,7 @@
             "open_issues": 34,
             "owner": "Netflix",
             "repo": "chaosmonkey",
-            "stars": 17275,
+            "stars": 17281,
             "topics": []
           },
           "first_seen": "2026-08-28T17:43:21.442Z"
@@ -97,7 +97,7 @@
             "open_issues": 95,
             "owner": "Shopify",
             "repo": "toxiproxy",
-            "stars": 12557,
+            "stars": 12561,
             "topics": [
               "chaos",
               "down",
@@ -128,7 +128,7 @@
             "open_issues": 401,
             "owner": "chaos-mesh",
             "repo": "chaos-mesh",
-            "stars": 8002,
+            "stars": 8004,
             "topics": [
               "chaos",
               "chaos-engineering",
@@ -160,10 +160,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-24T09:57:50Z",
-            "open_issues": 386,
+            "open_issues": 387,
             "owner": "chaosblade-io",
             "repo": "chaosblade",
-            "stars": 6483,
+            "stars": 6482,
             "topics": [
               "alibaba",
               "chaos-engineering",
@@ -219,7 +219,7 @@
             "open_issues": 451,
             "owner": "litmuschaos",
             "repo": "litmus",
-            "stars": 5749,
+            "stars": 5751,
             "topics": [
               "chaos-engineering",
               "chaos-experiments",
@@ -261,7 +261,7 @@
             "open_issues": 5,
             "owner": "asobti",
             "repo": "kube-monkey",
-            "stars": 3083,
+            "stars": 3084,
             "topics": [
               "chaos-monkey",
               "go",
@@ -287,7 +287,7 @@
             "open_issues": 4,
             "owner": "storax",
             "repo": "kubedoom",
-            "stars": 2177,
+            "stars": 2178,
             "topics": [
               "c",
               "docker",
@@ -319,7 +319,7 @@
             "open_issues": 3,
             "owner": "chaostoolkit",
             "repo": "chaostoolkit",
-            "stars": 2034,
+            "stars": 2035,
             "topics": [
               "automation",
               "chaos-engineering",
@@ -491,7 +491,7 @@
             "open_issues": 22,
             "owner": "kube-burner",
             "repo": "kube-burner",
-            "stars": 814,
+            "stars": 815,
             "topics": [
               "client-go",
               "containers",
@@ -590,8 +590,8 @@
             "id": 257085677,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T13:21:33Z",
-            "open_issues": 194,
+            "last_commit": "2026-11-30T15:19:58Z",
+            "open_issues": 193,
             "owner": "krkn-chaos",
             "repo": "krkn",
             "stars": 525,
@@ -1143,11 +1143,11 @@
                 "id": 54481074,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-23T03:20:39Z",
-                "open_issues": 9,
+                "last_commit": "2026-11-30T15:56:36Z",
+                "open_issues": 7,
                 "owner": "alexei-led",
                 "repo": "pumba",
-                "stars": 3188,
+                "stars": 3187,
                 "topics": [
                   "chaos",
                   "chaos-engineering",
@@ -1271,7 +1271,7 @@
             "open_issues": 125,
             "owner": "dastergon",
             "repo": "awesome-sre",
-            "stars": 13802,
+            "stars": 13800,
             "topics": [
               "alerting",
               "availability",
@@ -1331,7 +1331,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T14:35:11.080Z",
+    "last_updated": "2026-11-30T17:28:25.651Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Chaos Engineering resources.",
@@ -1340,10 +1340,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2023-12-28T19:30:06Z",
-      "open_issues": 76,
+      "open_issues": 77,
       "owner": "dastergon",
       "repo": "awesome-chaos-engineering",
-      "stars": 6706,
+      "stars": 6707,
       "topics": [
         "awesome",
         "awesome-list",
